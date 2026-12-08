@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnipHush — Private photo redaction and long screenshots</title>
+<meta name="description" content="On-device photo redaction, long screenshots, and batch review for iPhone.">
+<style>
+:root{color-scheme:dark;--base:#101112;--panel:#181a1b;--text:#f2f3ed;--muted:#c0c2b8;--line:#474b42;--accent:#d9ff78;--width:66rem;--space:clamp(1rem,4vw,3rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--base);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+a{color:var(--accent);text-underline-offset:.22em}
+a:focus-visible{outline:.16rem solid var(--accent);outline-offset:.25rem}
+header,main,footer{max-width:var(--width);margin-inline:auto;padding-inline:var(--space)}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.85rem;padding-block:1.25rem;border-block-end:1px solid var(--line)}
+.brand{font-weight:750;color:var(--text);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem}
+nav a{white-space:nowrap}
+main{padding-block:clamp(2.5rem,7vw,5.5rem)}
+section+section{border-block-start:1px solid var(--line);margin-block-start:3rem;padding-block-start:3rem}
+h1,h2,h3{line-height:1.18}
+h1{font-size:clamp(2.2rem,7.5vw,4.6rem);letter-spacing:-.055em;margin:0 0 1.15rem;max-width:15ch}
+h2{font-size:clamp(1.55rem,4vw,2.4rem);margin:0 0 .8rem}
+h3{font-size:1.08rem;margin:0}
+p{max-width:64ch}
+.lead{color:var(--muted);font-size:1.13rem;margin:0 0 1.5rem}
+.linkbutton{display:inline-block;background:var(--accent);color:var(--base);padding:.55rem 1rem;border-radius:.55rem;font-weight:720;text-decoration:none;overflow-wrap:anywhere}
+.deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;margin-block:2rem}
+.card{padding:1.15rem;background:var(--panel);border:1px solid var(--line);border-radius:.75rem}
+.card p{color:var(--muted);margin:.55rem 0 0}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem}
+footer{color:var(--muted);border-block-start:1px solid var(--line);padding-block:1.35rem 2rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="marketing.html">SnipHush <span lang="zh-Hans">面纱</span></a>
+<nav aria-label="Site"><a href="marketing.html">App</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="#zh" lang="zh-Hans">简体中文</a></nav>
+</header>
+<main>
+<section id="en">
+<h1>Hide private details before you share.</h1>
+<p class="lead">SnipHush is an iPhone app for redacting photos and stitching long screenshots. Image processing takes place on your device.</p>
+<a class="linkbutton" href="support.html">Get support</a>
+<div class="deck">
+<article class="card"><h3>Automatic redaction</h3><p>Detect faces, chat avatars, sensitive text, QR codes, and other barcodes. Review what’s hidden and adjust it by hand.</p></article>
+<article class="card"><h3>Long screenshots</h3><p>Join up to 15 equal-width screenshots at their original width, adjust seams in 1 px steps, and export a lossless PNG.</p></article>
+<article class="card"><h3>Batch review</h3><p>Process up to 20 images in one batch, then review and fine-tune each result.</p></article>
+</div>
+<p>Basic single-image tools and two-image stitching are free. Pro unlocks saving or sharing batch edits and Seamless Erase results, and saving or opening the redaction editor after stitching 3–15 images. Pro is available as an annual subscription or a one-time lifetime purchase.</p>
+</section>
+<section id="zh" lang="zh-Hans">
+<h2>发图之前，把隐私藏好</h2>
+<p class="lead">面纱是 iPhone 上的隐私打码和长截图工具。识别、编辑、拼接和导出都在设备上完成。</p>
+<a class="linkbutton" href="support.html#zh">获取技术支持</a>
+<div class="deck">
+<article class="card"><h3>自动打码</h3><p>识别人脸、聊天头像、敏感文字、二维码和其他条码。可以逐处复核和手动调整。</p></article>
+<article class="card"><h3>原宽长截图</h3><p>最多拼接 15 张同宽截图，支持 1 px 接缝微调，并以原宽导出无损 PNG。</p></article>
+<article class="card"><h3>批量复核</h3><p>每批最多 20 张，支持逐张识别、检查和精修。</p></article>
+</div>
+<p>基础单图打码和两张截图拼接可免费保存。保存或分享批次和无痕消字成品，或在拼接 3～15 张后保存或进入打码编辑，需解锁 Pro。Pro 提供年度订阅和终身买断。</p>
+</section>
+</main>
+<footer><p>SnipHush <span lang="zh-Hans">面纱</span> · <a href="privacy.html">Privacy policy <span lang="zh-Hans">隐私政策</span></a></p></footer>
+</body>
+</html>
